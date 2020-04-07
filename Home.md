@@ -1,8 +1,8 @@
-Welcome to the OrigamiGUI wiki!
+# Welcome to the OrigamiGUI wiki!
 
-# Developer Resources
+## Developer Resources
 
-* [Making an SDK with SapMachine/OpenJDK](making-sdk-with-openjdk)
+* [Making an SDK with SapMachine/OpenJDK](Making-JRE-with-OpenJDK)
 
 
 Creating App file for MAC:

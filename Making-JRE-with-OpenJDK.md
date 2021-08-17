@@ -44,3 +44,11 @@ Which gave me the following
    javafx.graphics/com.sun.javafx.util
    jdk.unsupported
 ```
+
+I did jdeps again using the following:
+
+```bat
+jdeps.exe --class-path="C:\Users\travis.pessetto\Downloads\sapmachine-jdk-11.0.12\libs" --module-path "C:\Program Files (x86)\Origami SMTP\javafx-sdk-11.0.2\lib" --add-modules javafx.base,javafx.graphics,javafx.fxml,javafx.swing,javafx.controls --list-deps "C:\Program Files (x86)\Origami SMTP\OrigamiGUI-1.13.0.jar"
+```
+
+So that is how I got all that were not JavaFX and included all JavaFX libs modules to make sure there wasn't a problem.
